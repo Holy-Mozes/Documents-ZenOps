@@ -1,0 +1,26 @@
+site_name: Moshe's Handbook
+site_description: Notes on WSL, Docker, and Close Call
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - toc.integrate
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+nav:
+  - Home: index.md
+  - WSL:
+      - WSL Basics: wsl.md
+  - Docker:
+      - Docker Basics: docker.md
+  - Close Call:
+      - Project Overview: close-call.md
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
